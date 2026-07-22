@@ -7,8 +7,8 @@
 
 /* Variables de color */
 :root {
-    --primary: #2c3e50;
-    --secondary: #3498db;
+    --primary: #13764e;
+    --secondary: #65cbb5;
     --accent: #e74c3c;
     --success: #2ecc71;
     --light: #ecf0f1;
@@ -29,7 +29,7 @@ body {
 }
 
 /* Contenedor principal */
-.login-container, #registro {
+.registro-container, #registro {
     width: 100%;
     display: flex;
     justify-content: center;
@@ -37,17 +37,27 @@ body {
 }
 
 /* Tarjeta de registro/login */
-.login-card, .formulariosCRM {
+.registro, .formulariosCRM {
     background: var(--white);
-    padding: 35px;
+    padding: 2.5rem;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    width: 100%;
-    max-width: 480px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.login-card:hover, .formulariosCRM:hover {
+.grid-fieldset {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 20px;
+    border: none;
+    padding: 10px;
+}
+
+.grid-fieldset {
+    grid-column: 1 / -1;
+}
+
+.registro:hover, .formulariosCRM:hover {
     transform: translateY(-3px);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
 }
@@ -55,13 +65,13 @@ body {
 /* Header de la tarjeta */
 header {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 2px;
 }
 
 header h1 {
-    font-size: 26px;
+    font-size: 34px;
     color: var(--primary);
-    margin-bottom: 6px;
+    margin-bottom: 10px;
 }
 
 header p {
@@ -72,6 +82,7 @@ header p {
 /* Campos del formulario (se agregaron text, tel, number y select) */
 .form-group {
     margin-bottom: 18px;
+    margin-top: 10px;
 }
 
 label {
@@ -160,9 +171,10 @@ input:valid:not(:placeholder-shown) {
 }
 
 .btn:hover {
-    background-color: #2980b9;
+    background-color: #094c30;
     transform: translateY(-1px);
     box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+    font-size: 19px;
 }
 
 .btn:active {
@@ -181,8 +193,9 @@ a {
 }
 
 a:hover {
-    color: #1b6ca8;
+    color: #0a4c22;
     text-decoration: underline;
+    font-size: 16px;
 }
 
 /* Responsive */

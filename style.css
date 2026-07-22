@@ -7,8 +7,8 @@
 
 /* Variables de color */
 :root {
-    --primary: #2c3e50;
-    --secondary: #3498db;
+    --primary: #13764e;
+    --secondary: #65cbb5;
     --accent: #e74c3c;
     --success: #2ecc71;
     --light: #ecf0f1;
@@ -160,9 +160,10 @@ input:valid:not(:placeholder-shown) {
 }
 
 .btn:hover {
-    background-color: #2980b9;
+    background-color: #094c30;
     transform: translateY(-1px);
     box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+    font-size: 19px;
 }
 
 .btn:active {
@@ -181,8 +182,9 @@ a {
 }
 
 a:hover {
-    color: #1b6ca8;
+    color: #0a4c22;
     text-decoration: underline;
+    font-size: 16px;
 }
 
 /* Responsive */

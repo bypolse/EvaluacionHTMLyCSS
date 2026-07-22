@@ -8,28 +8,28 @@
 </head>
 <body>
     
-    <header>
+    <main class="registro-container">  
+        <section class="registro">
+        <header>
         <h1>Registro del Cliente</h1>
-    </header>
-
-    <main>  
-        <section id = "registro">
+        </header>
             <form action="#" class="formulariosCRM">
+                <fieldset class="grid-fieldset">
                 <!-- Imputs del formulario -->
                 <div class="form-group"> 
-                    <label for="nombre"> Nombre:</label>
+                    <label for="nombre"> Nombre completo:</label>
                     <input type="text" name="nombre" id="nombre" required placeholder="Juan" pattern="[A-Za-záéíóúñÑ ]+">
                 </div>
 
                 <br>
                  <div class="form-group">
                     <label type="email" id="email">Email:</label> 
-                    <input type="email" name="email" id="email" required placeholder="Example@gmail.com">
+                    <input type="email" name="email" id="email" required placeholder="ejemplo@gmail.com">
                  </div>    
                  <br>
 
                  <br>
-                 <div>
+                 <div class="form-group">
                     <label for="cedula"> Cedula:</label>
                     <input type="tel" name="cedula" id="cedula" required placeholder="30759832" minlength="7" maxlength="8">
                  </div>
@@ -37,7 +37,7 @@
 
                  <br>
                  
-                 <div>
+                 <div class="form-group">
                     <label for="telefono"> Telefono:</label>
                     <input type="tel" name="telefono" id="telefono" required placeholder="04245744711" minlength="10" maxlength="11">
                  </div>
@@ -45,7 +45,7 @@
 
                 <br>
                  
-                 <div>
+                 <div class="form-group">
                     <label for="direccion"> Direccion:</label>
                     <input type="text" name="direccion" id="direccion" required placeholder="Centro Barquisimeto">
                  </div>
@@ -72,7 +72,7 @@
                  </div>
                  <br>
 
-                <div>
+                <div class="form-group">
                  <select id="País" name="País">
                         <option value="">
                         Seleccione su País
@@ -88,10 +88,7 @@
                     </select>
                 </div>
                 <br>
-                <label>
-                    <input type="checkbox" name="Termino" id="Termino">
-                    Acepto los términos y condiciones
-                </label>
+
                 <fieldset>
                     <legend>
                         Género
@@ -106,21 +103,21 @@
                 <br>
 
                 <br>
-                 <div>
+                 <div class="form-group">
                  <select id="industria" name="industria">
                         <option value="">
                         Industria
                         </option>
                     
-                        <option value="Te">
+                        <option value="Tc">
                         Tecnologia
                         </option>
 
-                        <option value="Co">
+                        <option value="Cm">
                         Comercio
                         </option>
 
-                        <option value="Sa">
+                        <option value="Sd">
                         Salud
                         </option>
 
@@ -131,6 +128,11 @@
                 </div>
                 <br>
 
+                <label>
+                    <input type="checkbox" name="Termino" id="Termino">
+                    Acepto los términos y condiciones
+                </label>
+                    </fieldset>
                 <button type="submit" class="btn"> Registrar</button>
 
                 <br>
