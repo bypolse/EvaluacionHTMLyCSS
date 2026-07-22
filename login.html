@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiCRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container">
+        <section class="login-card">
+            <header>
+                <h1>MiCRM</h1>
+                <p>Iniciar Sesion</p>
+            </header>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="email">Correo electronico</label>
+                    <input type="email" id="name" name="email" required placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Contrasena</label>
+                    <input type="password" id="password" name="password" required minlength="8" placeholder="Minimo 8 Caracteres">
+
+                </div>
+
+                <div class="form-group checkbox">
+                    <label for="remember">Recordarme</label>
+                    <input type="checkbox" id="remember" name="remember">
+                </div>
+
+                <button type="submit" class="btn-primary">Ingresar</button>
+            </form>
+            <footer>
+                <a href="#">Olvidaste tu contrasena?</a>
+                <a href="formulario.html">Registrarse</a> 
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
