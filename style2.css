@@ -47,14 +47,13 @@ body {
 
 .grid-fieldset {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr 1fr;
     gap: 15px 20px;
     border: none;
-    padding: 10px;
 }
 
 .grid-fieldset {
-    grid-column: 1 / -1;
+    grid-column: span 2;
 }
 
 .registro:hover, .formulariosCRM:hover {
